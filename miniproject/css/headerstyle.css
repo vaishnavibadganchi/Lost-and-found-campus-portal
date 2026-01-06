@@ -1,0 +1,120 @@
+    body {
+      font-family: "Inter", sans-serif;
+    }
+  
+        .login-btn {
+      background-color: transparent;
+      border: 1px solid white;
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .login-btn:hover {
+      background-color: white;
+      color: #002b5c;
+    }
+
+    .signup-btn {
+      background-color: #28a745;
+      border: none;
+      color: white;
+      padding: 0.5rem 1.5rem;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+    .menu:hover{
+        /*background-color: #f8f9fa;
+        color: #4a90e2;
+       padding:0 10px 0 10px;*/
+        border-bottom:2px solid black;
+
+    }
+
+    .signup-btn:hover {
+      background-color: #218838;
+    }
+
+    .dropdown {
+      position: relative;
+      
+    }
+
+    .dropbtn {
+      background-color: transparent;
+      color: white;
+      padding: 0.5rem;
+      font-size: 1rem;
+      border: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      right: 0;
+      background-color: white;
+      min-width: 200px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      border-radius: 4px;
+      z-index: 1000;
+    }
+   
+
+    .dropdown-content a {
+      color: #333;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: background-color 0.3s;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #f8f9fa;
+      color: #002b5c;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    .dropdown:hover .dropbtn {
+      background-color: rgba(255,255,255,0.1);
+    }
+
+    .user-avatar {
+      width: 32px;
+      height: 32px;
+      background-color: #0056b3;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1rem;
+    }
+
+    .notification-badge {
+      position: relative;
+      padding-right: 0.5rem;
+    }
+
+    .notification-badge .badge {
+      position: absolute;
+      top: -5px;
+      right: 0;
+      background-color: #dc3545;
+      color: white;
+      border-radius: 50%;
+      padding: 0.25rem 0.5rem;
+      font-size: 0.75rem;
+    }
